@@ -1,13 +1,30 @@
-### 👋 About Me:
-🔧 I'm currently working on<br>Building ETL/ELT pipelines and data projects using Azure, Databricks, and PySpark
-🤝 I'm looking to collaborate on<br>Data engineering, ETL pipelines, and Lakehouse architecture projects
-🙌 I'm looking for help with<br>Advanced PySpark, Azure Data Factory, and production-grade pipeline design
-🌱 I'm currently learning<br>Databricks, Apache Spark, Azure Data Engineering, and SQL performance tuning
-💬 Ask me about<br>Python, SQL, PySpark, ETL/ELT, Databricks, and data cleaning & validation
-⚡ Fun fact<br>I love turning messy raw data into reliable, production-grade pipelines 📊
+# Hi, I'm Krishna Bhagat 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/next_developerx) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/krishnaking407) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Next_Developer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kumarkrishna1552004@gmail.com)
+**Aspiring Data Engineer.** I turn messy raw data into clean, tested datasets with SQL, Python and PySpark, and I share what I learn (and what breaks) in public.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+🎓 BCA (CSE) graduate · 📜 Databricks Certified Data Engineer Associate · 📍 Greater Delhi Area, India
+
+## 🚀 Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**sales-data-analysis-dashboard**](https://github.com/krishnaking407/sales-data-analysis-dashboard) | End-to-end pipeline: clean a messy sales export, reconcile row counts and revenue, aggregate in SQL, chart results. Includes tests. Uses a synthetic dataset. | Python, pandas, SQLite, matplotlib, pytest |
+
+**Coming over the next weeks** (follow along, not published yet):
+- `sql-30-problems`: my T-SQL practice (window functions, CTEs, gaps-and-islands)
+- `pyspark-medallion-pipeline`: bronze → silver → gold with data quality checks
+- `autopriceai`: used-car price prediction (synthetic data, stated clearly)
+
+## 🛠️ Stack
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0072C6?style=flat&logo=microsoftazure&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
+
+## 🌱 Currently learning
+
+Spark and Delta Lake on Databricks · Azure Data Engineering · SQL performance tuning · building production-style pipelines with data quality checks
+
+## 📫 Contact
+
+[LinkedIn](https://linkedin.com/in/krishnaking407)
+
+*Open to entry-level data engineering roles and internships. Happy to chat about pipelines, SQL and Spark.*
